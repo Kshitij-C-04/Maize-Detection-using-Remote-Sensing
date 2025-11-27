@@ -114,13 +114,6 @@ flat_data = pd.DataFrame({
     "green": green.flatten()
 })
 
-# ----------------------------
-# ✅ STEP 6.5: Save Extracted Pixel Data to CSV
-# ----------------------------
-output_csv_path = "extracted_pixel_data.csv"
-flat_data.to_csv(output_csv_path, index=False)
-print(f"\n💾 Extracted pixel-level data saved as: {output_csv_path}")
-print(f"   → Contains {len(flat_data)} rows of NDVI, RED, GREEN, NIR values")
 
 # ----------------------------
 # STEP 7: Predict with All Models
